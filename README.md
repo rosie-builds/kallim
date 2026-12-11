@@ -90,6 +90,7 @@ On top of the 45 lessons, the placement test and the exercises, the platform now
 | Reading | `/reading/`, `/reading/[slug]/` | **18 graded passages (A1–C1), 74 questions.** Glossary per passage, main-idea / detail / inference / vocabulary questions, each with an Arabic explanation. All passages are original (see SOURCES.md). |
 | Vocabulary | `/vocabulary/` | **8 topic decks, 96 words**, flashcards with a 5-box spaced-repetition schedule. Wrong answers feed the review queue. |
 | Pronunciation | `/pronunciation/` | The sounds Arabic speakers mix up, minimal pairs, stress and linking, with browser speech synthesis on every word and line. |
+| Travel English | `/travel/`, `/travel/[slug]/` | **10 spoken scripts, 39 exchanges, 78 likely answers.** Airport check-in, security, immigration and customs, the taxi, hotel check-in and a complaint, restaurant, shopping and paying, directions, pharmacy and doctor, emergency. Each: what you say, what they ask back, the likely answers, key phrases, a role-play that hides your lines, and a browser speech check where the browser supports it. |
 | Daily drill | `/drill/` | A five-minute mix: due vocabulary, one grammar item, one reading question — different each day. |
 
 SOURCES.md records where the content came from and its licence.
@@ -111,3 +112,18 @@ SOURCES.md records where the content came from and its licence.
 | Home, Arabic (390) | Grammar in English (1440) |
 | --- | --- |
 | ![Home mobile](screenshots/home-ar-390.png) | ![Grammar English](screenshots/grammar-en-1440.png) |
+
+### v2.1 additions
+
+- Travel section in the nav and linked from the home page, plus a home-page strip that points into the library.
+- Section headings on `/plan/`, `/placement/`, `/vocabulary/`, `/pronunciation/` and `/drill/` are bilingual.
+- A wrong multiple-choice answer now reads "الإجابة الصحيحة: B" instead of a bare number.
+- "Say the line" practice on travel, pronunciation and conversation pages, using the browser's speech recognition where it exists (word-overlap check, forgiving). Where it does not exist, the button is not shown and only the listen button appears.
+
+| Travel script with translation (1440) | Travel, mobile (390) |
+| --- | --- |
+| ![Travel](screenshots/travel.png) | ![Travel mobile](screenshots/travel-mobile.png) |
+
+| Plan in English (1440) | Home in English (1440) |
+| --- | --- |
+| ![Plan English](screenshots/plan-en.png) | ![Home English](screenshots/home-en-1440.png) |
