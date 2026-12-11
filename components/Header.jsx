@@ -9,10 +9,9 @@ import Logo from './Logo';
 const LINKS = [
   { href: '/', key: 'nav.home' },
   { href: '/courses/', key: 'nav.courses' },
+  { href: '/library/', key: 'nav.library' },
+  { href: '/plan/', key: 'nav.plan' },
   { href: '/placement/', key: 'nav.placement' },
-  { href: '/pricing/', key: 'nav.pricing' },
-  { href: '/about/', key: 'nav.about' },
-  { href: '/contact/', key: 'nav.contact' },
 ];
 
 export default function Header() {
