@@ -76,3 +76,38 @@ Captured on the live site at 1440px and 390px, in Arabic and English, after the 
 - The demo notice appears in the footer, on the courses page, under the pricing table and in the signup dialog.
 - The signup dialog returns a demo reference (`KLM-XXXX-XXXX`) generated in the browser; nothing is transmitted.
 - Built as an original product; no third-party course content, logos or teacher identities are reproduced.
+
+## The full course (v2)
+
+On top of the 45 lessons, the placement test and the exercises, the platform now ships a complete practice library. Every section is content-complete, and all progress lives in `localStorage`.
+
+| Section | Route | What is in it |
+| --- | --- | --- |
+| Placement test | `/placement/` | 20 adaptive questions across grammar, vocabulary and reading. Each item is graded A1–C1 by difficulty; a right answer makes the next one harder, a wrong one easier. The result is a CEFR level plus a per-skill breakdown, and it generates the 30-day plan. |
+| 30-day plan | `/plan/` | Day-by-day: one grammar topic, one conversation, one reading passage and one vocabulary deck. Days can be ticked off, progress persists, and retaking the test regenerates the plan. |
+| Grammar library | `/grammar/`, `/grammar/[slug]/` | **34 topics, A1 to C1, 317 exercises.** Every page: الفكرة في سطر, the rule, a forms table, a wrong/right contrast pair, examples with Arabic, الكلمات الدالة (signal words with a ready sentence each), أخطاء العرب الشائعة with why Arabic causes them, and exercises with the answer and an Arabic "why". |
+| Conversations | `/conversations/`, `/conversations/[slug]/` | **40 dialogues in 12 situations, 120 comprehension questions.** Line-by-line Arabic translation toggle, key phrases, role-play mode that hides your side, and 3 questions per dialogue. |
+| Reading | `/reading/`, `/reading/[slug]/` | **18 graded passages (A1–C1), 74 questions.** Glossary per passage, main-idea / detail / inference / vocabulary questions, each with an Arabic explanation. All passages are original (see SOURCES.md). |
+| Vocabulary | `/vocabulary/` | **8 topic decks, 96 words**, flashcards with a 5-box spaced-repetition schedule. Wrong answers feed the review queue. |
+| Pronunciation | `/pronunciation/` | The sounds Arabic speakers mix up, minimal pairs, stress and linking, with browser speech synthesis on every word and line. |
+| Daily drill | `/drill/` | A five-minute mix: due vocabulary, one grammar item, one reading question — different each day. |
+
+SOURCES.md records where the content came from and its licence.
+
+## Screenshots (v2)
+
+| Home, Arabic (1440) | Placement result (1440) |
+| --- | --- |
+| ![Home](screenshots/home-ar-1440.png) | ![Placement result](screenshots/placement-result.png) |
+
+| 30-day plan (1440) | Grammar topic with an answered exercise (1440) |
+| --- | --- |
+| ![Plan](screenshots/plan.png) | ![Grammar](screenshots/grammar-exercise.png) |
+
+| Conversation with translation (1440) | Reading passage (1440) |
+| --- | --- |
+| ![Conversation](screenshots/conversation.png) | ![Reading](screenshots/reading.png) |
+
+| Home, Arabic (390) | Grammar in English (1440) |
+| --- | --- |
+| ![Home mobile](screenshots/home-ar-390.png) | ![Grammar English](screenshots/grammar-en-1440.png) |
