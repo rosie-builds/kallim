@@ -43,7 +43,7 @@ npm run build    # static export to out/
 
 ## Screenshots
 
-Captured on the live site at 1440px and 390px, in Arabic and English.
+Captured on the live site at 1440px and 390px, in Arabic and English, after the checks below.
 
 | Home, Arabic (1440) | Home, English (1440) |
 | --- | --- |
@@ -60,6 +60,16 @@ Captured on the live site at 1440px and 390px, in Arabic and English.
 | Home, Arabic (390) | Home, English (390) |
 | --- | --- |
 | ![Home mobile Arabic](screenshots/home-ar-mobile.png) | ![Home mobile English](screenshots/home-en-mobile.png) |
+
+## Verified on the live build
+
+- Home, courses, a level page, a lesson, placement, pricing, about, contact, 404 and offline all load at 1440px and 390px with no horizontal overflow (`document.scrollWidth` equals the viewport) and no console errors.
+- Every image loads; no broken requests in either language.
+- The placement test was run end to end twice: all answers wrong scored **0/10 → A1**, all correct scored **10/10 → C1**, and the level persisted in `localStorage`.
+- The lesson exercise was answered through the UI: `walked` checked as correct, the explanation appeared, "Complete lesson" stored `{score: 1}` and the page showed the completed state.
+- The pricing toggle switched monthly to yearly and recalculated all three plans.
+- The signup dialog validated the fields and returned a demo reference (`KLM-XXXX-XXXX`).
+- Arabic is RTL end to end, including the header order, arrows and number direction; English flips to LTR with the same layout.
 
 ## Notes
 
