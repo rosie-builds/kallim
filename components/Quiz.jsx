@@ -89,7 +89,7 @@ export default function Quiz({ items, kind = 'grammar', onDone, onAnswer, title 
         ) : (
           <button type="button" className="btn btn-primary" onClick={next}>{i + 1 >= items.length ? pick({ ar: 'شوف النتيجة', en: 'See result' }) : pick({ ar: 'التالي', en: 'Next' })}</button>
         )}
-        {checked && <span className={`verdict${correct ? ' is-correct' : ' is-wrong'}`} role="status">{correct ? pick({ ar: 'صح ✔', en: 'Correct ✔' }) : pick({ ar: `الصح: ${isMcq ? item.opts[item.a] : item.a}`, en: `Answer: ${isMcq ? item.opts[item.a] : item.a}` })}</span>}
+        {checked && <span className={`verdict${correct ? ' is-correct' : ' is-wrong'}`} role="status">{correct ? pick({ ar: 'صح ✔', en: 'Correct ✔' }) : pick({ ar: `الإجابة الصحيحة: ${isMcq ? String.fromCharCode(65 + item.a) : item.a}`, en: `Correct answer: ${isMcq ? String.fromCharCode(65 + item.a) : item.a}` })}</span>}
         {checked && !isMcq && <Speak text={String(item.a)} label={pick({ ar: 'اسمع', en: 'Listen' })} />}
       </div>
       {checked && (

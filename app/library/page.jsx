@@ -4,6 +4,7 @@ import { CONVERSATIONS, SITUATIONS } from '@/lib/conversations';
 import { READINGS, TOTAL_READING_QUESTIONS } from '@/lib/reading';
 import { TOTAL_WORDS, DECKS } from '@/lib/vocab';
 import { SOUNDS } from '@/lib/pronunciation';
+import { TRAVEL } from '@/lib/travel';
 
 export const metadata = { title: 'المكتبة — كلّم' };
 
@@ -13,6 +14,7 @@ const CARDS = [
   { href: '/reading/', ar: 'القراءة', en: 'Reading', sub: `${READINGS.length} قطعة · ${TOTAL_READING_QUESTIONS} سؤال`, body: 'قطع متدرجة بمسرد كلمات وأسئلة فهم (فكرة، تفصيل، استنتاج، معنى) وشرح عربي.' },
   { href: '/vocabulary/', ar: 'المفردات', en: 'Vocabulary', sub: `${TOTAL_WORDS} كلمة · ${DECKS.length} ديك`, body: 'بطاقات بمراجعة متباعدة، والغلط بيرجعلك بسرعة.' },
   { href: '/pronunciation/', ar: 'النطق', en: 'Pronunciation', sub: `${SOUNDS.length} صوت`, body: 'الأصوات اللي العربي بيلخبطها، أزواج للمقارنة، النبرة والربط، وصوت من المتصفح.' },
+  { href: '/travel/', ar: 'لما تسافر', en: 'Travel English', sub: `${TRAVEL.length} سكربت`, body: 'إنت بتقول إيه، هما هيسألوك إيه، والردود المحتملة — مع تمثيل أدوار.' },
   { href: '/drill/', ar: 'تدريب ٥ دقايق', en: '5-minute drill', sub: 'كل يوم', body: 'مفردات مستحقة + نقطة قواعد + سؤال قراءة، في خمس دقايق.' },
 ];
 

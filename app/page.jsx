@@ -7,6 +7,7 @@ import { STATS, TEACHERS, TESTIMONIALS } from '@/lib/content';
 import { readProgress, readLevel, openSignup } from '@/lib/progress';
 import Reveal from '@/components/Reveal';
 import Exercise from '@/components/Exercise';
+import LibraryStrip from '@/components/LibraryStrip';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const SAMPLE = getLesson('a2-last-weekend');
@@ -223,6 +224,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <LibraryStrip />
     </>
   );
 }

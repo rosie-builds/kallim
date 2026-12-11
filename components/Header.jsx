@@ -10,6 +10,7 @@ const LINKS = [
   { href: '/', key: 'nav.home' },
   { href: '/courses/', key: 'nav.courses' },
   { href: '/library/', key: 'nav.library' },
+  { href: '/travel/', key: 'nav.travel' },
   { href: '/plan/', key: 'nav.plan' },
   { href: '/placement/', key: 'nav.placement' },
 ];

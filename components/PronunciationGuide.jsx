@@ -2,6 +2,7 @@
 import { useI18n } from '@/lib/i18n';
 import { SOUNDS, STRESS, DRILL_LINES } from '@/lib/pronunciation';
 import Speak from './Speak';
+import SayIt from './SayIt';
 
 export default function PronunciationGuide() {
   const { pick } = useI18n();
@@ -38,6 +39,7 @@ export default function PronunciationGuide() {
             <span className="en" dir="ltr">{d.en}</span>
             <span className="ar">{d.ar}</span>
             <Speak text={d.en} label={pick({ ar: 'اسمع', en: 'Listen' })} />
+            <SayIt text={d.en} label={pick({ ar: 'قولها', en: 'Say it' })} />
           </div>
         ))}
       </div>

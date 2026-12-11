@@ -7,6 +7,7 @@ import { markLibrary } from '@/lib/progress';
 import Quiz from './Quiz';
 import LibraryTabs from './LibraryTabs';
 import Speak from './Speak';
+import SayIt from './SayIt';
 
 export default function ConversationView({ slug }) {
   const { pick } = useI18n();
@@ -61,6 +62,7 @@ export default function ConversationView({ slug }) {
                     {!hidden && <Speak text={l.en} label="" />}
                   </div>
                   {showAr && !hidden && <div className="dlg-ar">{l.ar}</div>}
+                  {role === l.s && !hidden && <SayIt text={l.en} label={pick({ ar: 'قول سطرك', en: 'Say your line' })} />}
                   {hidden && <button type="button" className="toggle-btn" onClick={() => setRevealed((r) => ({ ...r, [i]: true }))}>{pick({ ar: 'اكشف سطري', en: 'Reveal my line' })}</button>}
                 </div>
               </div>
