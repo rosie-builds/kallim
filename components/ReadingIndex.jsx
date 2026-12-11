@@ -15,7 +15,7 @@ export default function ReadingIndex() {
         <div className="shell">
           <span className="eyebrow">{pick({ ar: 'المكتبة', en: 'Library' })}</span>
           <h1>{pick({ ar: 'تدريب القراءة', en: 'Reading practice' })}</h1>
-          <p className="lead">{pick({ ar: `${READINGS.length} قطعة متدرجة من A1 لـ C1. كل قطعة فيها مسرد للكلمات الصعبة وأسئلة فهم (الفكرة، التفصيل، الاستنتاج، معنى الكلمة) مع شرح عربي ليه.', en: `${READINGS.length} graded passages from A1 to C1, each with a glossary and comprehension questions (main idea, detail, inference, vocabulary) explained in Arabic.` })}</p>
+          <p className="lead">{pick({ ar: `${READINGS.length} قطعة متدرجة من A1 لـ C1. كل قطعة فيها مسرد للكلمات الصعبة وأسئلة فهم (الفكرة، التفصيل، الاستنتاج، معنى الكلمة) مع شرح عربي ليه.`, en: `${READINGS.length} graded passages from A1 to C1, each with a glossary and comprehension questions (main idea, detail, inference, vocabulary) explained in Arabic.` })}</p>
           <LibraryTabs />
           <div className="filter-row" role="tablist" style={{ marginTop: '1.4rem' }}>
             <button type="button" role="tab" aria-selected={lv === 'all'} className={`chip-btn${lv === 'all' ? ' is-on' : ''}`} onClick={() => setLv('all')}>{pick({ ar: 'كل المستويات', en: 'All levels' })}</button>
