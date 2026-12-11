@@ -59,6 +59,7 @@ p { text-wrap: pretty; }
 
 .shell { width: min(100% - 2.5rem, var(--shell)); margin-inline: auto; }
 .section { padding-block: clamp(3.5rem, 7vw, 6.5rem); }
+.section-tight { padding-top: clamp(0.5rem, 1.5vw, 1.2rem); }
 .center { text-align: center; }
 .muted { color: var(--muted); }
 .small { font-size: 0.9rem; }
@@ -207,6 +208,9 @@ html[lang='ar'] .eyebrow { letter-spacing: 0.04em; text-transform: none; font-si
 .hero-facts span { font-size: 0.82rem; color: var(--muted); }
 .hero-art { position: relative; }
 .hero-art img { width: 100%; border-radius: var(--r-xl); box-shadow: var(--shadow-md); }
+.quote-levels > span[aria-hidden] { display: inline-block; }
+[dir='rtl'] .quote-levels > span[aria-hidden] { transform: scaleX(-1); }
+.footer-copy { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
 .float-card {
   position: absolute;
   inset-inline-start: -1.2rem;
@@ -626,7 +630,10 @@ textarea { resize: vertical; }
   }
   .hero-copy { order: 2; }
   .hero-art { order: 1; }
-  .float-card { inset-inline-start: auto; inset-inline-end: 1rem; bottom: 1rem; }
+  .quote-levels > span[aria-hidden] { display: inline-block; }
+[dir='rtl'] .quote-levels > span[aria-hidden] { transform: scaleX(-1); }
+.footer-copy { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.float-card { inset-inline-start: auto; inset-inline-end: 1rem; bottom: 1rem; }
   .course-row { grid-template-columns: 140px 1fr; }
   .course-side { grid-column: 1 / -1; }
   .course-side .btn { width: 100%; }
@@ -649,7 +656,10 @@ textarea { resize: vertical; }
   .stats-band { padding: 1.4rem; }
   .stats-band strong { font-size: 1.5rem; }
   .hero-actions .btn, .lesson-foot .btn { flex: 1 1 100%; }
-  .float-card { max-width: 12rem; padding: 0.7rem 0.85rem; }
+  .quote-levels > span[aria-hidden] { display: inline-block; }
+[dir='rtl'] .quote-levels > span[aria-hidden] { transform: scaleX(-1); }
+.footer-copy { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.float-card { max-width: 12rem; padding: 0.7rem 0.85rem; }
   .float-card strong { font-size: 0.85rem; }
   .lesson-block, .side-card, .sample-card { padding: 1.15rem; }
   .plan { padding: 1.5rem 1.2rem; }

@@ -48,7 +48,7 @@ export default function PlacementPage() {
           <h1>{t('test.title')}</h1>
           <p className="lead">{t('test.sub')}</p>
           <ul className="placement-points">
-            <li>{`${total} ${t('test.q')}`}</li>
+            <li>{t('test.qCount')}</li>
             <li>{t('test.saved')}</li>
             <li>{pick(LEVELS[0].name)} → {pick(LEVELS[LEVELS.length - 1].name)}</li>
           </ul>

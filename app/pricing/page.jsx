@@ -39,7 +39,10 @@ export default function PricingPage() {
                 <span className="plan-tag">{pick(plan.tagline)}</span>
                 <div className="plan-price">
                   {price === 0 ? (
-                    <strong>{t('pricing.free')}</strong>
+                    <>
+                      <strong dir="ltr">0</strong>
+                      <span>{lang === 'ar' ? 'جنيه' : 'EGP'}</span>
+                    </>
                   ) : (
                     <>
                       <strong>{price.toLocaleString(lang === 'ar' ? 'en-US' : 'en-US')}</strong>

@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="shell footer-bottom">
-        <span>© 2026 {t('brand')} · {t('footer.rights')}</span>
+        <span className="footer-copy"><span>{t('brand')}</span><span dir="ltr">© 2026</span><span>·</span><span>{t('footer.rights')}</span></span>
         <span className="demo-chip">{t('demo.badge')}</span>
       </div>
     </footer>

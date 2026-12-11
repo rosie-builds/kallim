@@ -32,7 +32,7 @@ export default function CourseIndex() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-tight">
         <div className="shell">
           <div className="course-list">
             {shown.map((lvl, i) => (
@@ -59,7 +59,7 @@ export default function CourseIndex() {
                   </ul>
                 </div>
                 <div className="course-side">
-                  <Link href={`/courses/${lvl.id}/`} className="btn btn-primary">{t('cta.lesson')}</Link>
+                  <Link href={`/courses/${lvl.id}/`} className="btn btn-primary">{t('courses.view')}</Link>
                 </div>
               </Reveal>
             ))}

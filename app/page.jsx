@@ -55,7 +55,7 @@ export default function HomePage() {
             <ul className="hero-facts">
               {STATS.map((s) => (
                 <li key={s.key}>
-                  <strong>{s.value}</strong>
+                  <strong dir="ltr">{s.value}</strong>
                   <span>{t(s.key)}</span>
                 </li>
               ))}
@@ -68,7 +68,7 @@ export default function HomePage() {
             <div className="float-card">
               <span className="float-label">{t('hero.badge')}</span>
               <strong>Ordering at a café</strong>
-              <span className="float-meta">A1 · {t('lesson.minutes')} 7</span>
+              <span className="float-meta">{`A1 · 7 ${t('lesson.minutes')}`}</span>
             </div>
           </div>
         </div>
@@ -215,7 +215,7 @@ export default function HomePage() {
         <div className="shell cta-inner">
           <div>
             <h2>{level ? `${t('test.result')}: ${level.toUpperCase()}` : t('pricing.title')}</h2>
-            <p>{level ? t('pricing.sub') : t('hero.sub')}</p>
+            <p>{t('pricing.sub')}</p>
           </div>
           <div className="cta-actions">
             <Link href="/pricing/" className="btn btn-primary btn-lg">{t('nav.pricing')}</Link>

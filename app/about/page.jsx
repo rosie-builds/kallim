@@ -56,7 +56,7 @@ export default function AboutPage() {
                 <p>{pick(person.bio)}</p>
                 <div className="teacher-meta">
                   <span>{pick(person.languages)}</span>
-                  <span>{`${person.years} ${t('common.min') === 'min' ? 'yrs' : 'سنة'}`}</span>
+                  <span>{`${person.years} ${t('about.years')}`}</span>
                 </div>
               </Reveal>
             ))}
