@@ -22,6 +22,14 @@ export default function Header() {
 
   useEffect(() => { setOpen(false); }, [pathname]);
   useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [open]);
+  useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     return () => { document.body.style.overflow = ''; };
   }, [open]);
@@ -76,23 +84,26 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="mobile-panel">
-          <nav className="mobile-nav">
-            {LINKS.map((l) => (
-              <Link key={l.href} href={l.href} className={`mobile-link${isActive(l.href) ? ' is-active' : ''}`}>
-                {t(l.key)}
-              </Link>
-            ))}
-          </nav>
-          <div className="mobile-actions">
-            <button type="button" className="btn btn-primary" onClick={() => { setOpen(false); openSignup(); }}>
-              {t('cta.startLong')}
-            </button>
-            <button type="button" className="btn btn-ghost" onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}>
-              {t('lang.switch')}
-            </button>
+        <>
+          <button type="button" className="mobile-backdrop" aria-label={t('menu.close')} onClick={() => setOpen(false)} />
+          <div className="mobile-panel">
+            <nav className="mobile-nav">
+              {LINKS.map((l) => (
+                <Link key={l.href} href={l.href} className={`mobile-link${isActive(l.href) ? ' is-active' : ''}`} onClick={() => setOpen(false)}>
+                  {t(l.key)}
+                </Link>
+              ))}
+            </nav>
+            <div className="mobile-actions">
+              <button type="button" className="btn btn-primary" onClick={() => { setOpen(false); openSignup(); }}>
+                {t('cta.startLong')}
+              </button>
+              <button type="button" className="btn btn-ghost" onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}>
+                {t('lang.switch')}
+              </button>
+            </div>
           </div>
-        </div>
+        </>
       )}
     </header>
   );

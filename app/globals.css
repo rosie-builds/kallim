@@ -133,9 +133,9 @@ html[lang='ar'] .eyebrow { letter-spacing: 0.04em; text-transform: none; font-si
   top: 0;
   z-index: 90;
   background: rgba(251, 246, 236, 0.88);
-  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
+.site-header::before { content: ''; position: absolute; inset: 0; z-index: -1; backdrop-filter: blur(14px); pointer-events: none; }
 .header-inner {
   display: flex;
   align-items: center;
@@ -177,16 +177,29 @@ html[lang='ar'] .eyebrow { letter-spacing: 0.04em; text-transform: none; font-si
 .burger.is-open span:nth-child(2) { opacity: 0; }
 .burger.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .burger span { transition: transform 0.25s var(--ease), opacity 0.2s; }
-.mobile-panel {
+.mobile-backdrop {
   position: fixed;
-  inset-inline: 0;
-  top: 74px;
-  bottom: 0;
+  inset: 74px 0 0;
+  z-index: 89;
+  border: 0;
+  padding: 0;
+  background: rgba(11, 43, 42, 0.24);
+  cursor: default;
+}
+.mobile-panel {
+  position: absolute;
+  z-index: 100;
+  inset-inline: max(1rem, calc((100vw - var(--container)) / 2));
+  top: calc(100% + 0.6rem);
+  max-height: calc(100dvh - 6rem);
   background: var(--cream);
-  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: 0 20px 60px rgba(11, 43, 42, 0.2);
+  padding: 1.25rem 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.2rem;
   overflow-y: auto;
   animation: slideDown 0.25s var(--ease);
 }
