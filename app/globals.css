@@ -659,8 +659,8 @@ textarea { resize: vertical; }
   .quote-levels > span[aria-hidden] { display: inline-block; }
 [dir='rtl'] .quote-levels > span[aria-hidden] { transform: scaleX(-1); }
 .footer-copy { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
-.float-card { max-width: 12rem; padding: 0.7rem 0.85rem; }
-  .float-card strong { font-size: 0.85rem; }
+  .float-card { position: static; max-width: none; margin: 0.9rem 0 0; padding: 0.75rem 0.9rem; }
+  .float-card strong { font-size: 0.88rem; }
   .lesson-block, .side-card, .sample-card { padding: 1.15rem; }
   .plan { padding: 1.5rem 1.2rem; }
   .result-level { font-size: 3.4rem; }
