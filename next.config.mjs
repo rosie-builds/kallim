@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
-const base = process.env.NEXT_PUBLIC_BASE_PATH ?? '/kallim';
+// المسار بييجي من البيئة: فاضي على Vercel (kallim.vercel.app)، و"/kallim" على GitHub Pages
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const nextConfig = {
   output: 'export',
   trailingSlash: true,

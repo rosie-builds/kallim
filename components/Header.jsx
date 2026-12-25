@@ -5,14 +5,26 @@ import { useEffect, useState } from 'react';
 import { useI18n } from '@/lib/i18n';
 import { openSignup } from '@/lib/progress';
 import Logo from './Logo';
+import ThemeToggle from './ThemeToggle';
 
 const LINKS = [
   { href: '/', key: 'nav.home' },
   { href: '/courses/', key: 'nav.courses' },
   { href: '/library/', key: 'nav.library' },
-  { href: '/travel/', key: 'nav.travel' },
+  { href: '/exam/', key: 'nav.exam' },
+  { href: '/dashboard/', key: 'nav.dashboard' },
   { href: '/plan/', key: 'nav.plan' },
+];
+
+// روابط الموبايل: كل حاجة، عشان محدش يدوّر
+const MOBILE_EXTRA = [
+  { href: '/review/', key: 'nav.review' },
+  { href: '/pronunciation/', key: 'nav.pron' },
+  { href: '/vocabulary/', key: 'nav.vocab' },
+  { href: '/certificate/', key: 'nav.certificate' },
   { href: '/placement/', key: 'nav.placement' },
+  { href: '/travel/', key: 'nav.travel' },
+  { href: '/search/', key: 'nav.search' },
 ];
 
 export default function Header() {
@@ -56,6 +68,13 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
+          <Link href="/search/" className="icon-btn" aria-label={t('nav.search')} title={t('nav.search')}>
+            <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="1.9" />
+              <path d="M16.5 16.5L21 21" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
+            </svg>
+          </Link>
+          <ThemeToggle />
           <button
             type="button"
             className="lang-pill"
@@ -88,7 +107,7 @@ export default function Header() {
           <button type="button" className="mobile-backdrop" aria-label={t('menu.close')} onClick={() => setOpen(false)} />
           <div className="mobile-panel">
             <nav className="mobile-nav">
-              {LINKS.map((l) => (
+              {[...LINKS, ...MOBILE_EXTRA].map((l) => (
                 <Link key={l.href} href={l.href} className={`mobile-link${isActive(l.href) ? ' is-active' : ''}`} onClick={() => setOpen(false)}>
                   {t(l.key)}
                 </Link>

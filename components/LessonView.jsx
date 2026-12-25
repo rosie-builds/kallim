@@ -5,6 +5,7 @@ import { useI18n } from '@/lib/i18n';
 import { getLesson, getNextLesson, getLevel, lessonsOfLevel } from '@/lib/curriculum';
 import { readProgress, markLessonDone } from '@/lib/progress';
 import Exercise from '@/components/Exercise';
+import SpeechPractice from '@/components/SpeechPractice';
 import Reveal from '@/components/Reveal';
 
 function speak(text) {
@@ -86,6 +87,14 @@ export default function LessonView({ slug }) {
                 </li>
               ))}
             </ul>
+          </Reveal>
+
+          <Reveal className="lesson-block">
+            <h2 className="block-title">{pick({ ar: 'اتكلم', en: 'Speak it' })}</h2>
+            <p className="block-text muted small">
+              {pick({ ar: 'شغّل المايك وقول جمل الدرس. بنقارن كلمة بكلمة ونطلع سكور.', en: 'Turn on the mic and say the lesson phrases. We compare word by word and score it.' })}
+            </p>
+            <SpeechPractice sentences={lesson.phrases.map((p) => ({ en: p.en, ar: p.ar, level: lesson.cefr }))} />
           </Reveal>
 
           <Reveal className="lesson-block">

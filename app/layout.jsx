@@ -1,7 +1,7 @@
 import './globals.css';
 import Providers from '@/components/Providers';
 
-const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '/kallim';
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 export const metadata = {
   title: 'كلّم — إنجليزي للمصريين | Kallim',
@@ -9,6 +9,12 @@ export const metadata = {
     'منصة كلّم لتعليم الإنجليزي للمصريين: مسارات من A1 لـ C1، دروس قصيرة، تدريب على الكلام، واختبار تحديد مستوى مجاني.',
   applicationName: 'Kallim',
   manifest: `${BASE}/manifest.webmanifest`,
+  appleWebApp: { capable: true, title: 'كلّم', statusBarStyle: 'default' },
+  openGraph: {
+    title: 'كلّم — إنجليزي للمصريين',
+    description: 'مسارات من A1 لـ C1، تدريب نطق بالميكروفون، مراجعة متباعدة، وامتحانات مستوى.',
+    type: 'website',
+  },
 };
 
 export const viewport = {
@@ -27,7 +33,7 @@ export default function RootLayout({ children }) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var l=localStorage.getItem('kallim:lang')||'ar';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';}catch(e){}",
+              "try{var l=localStorage.getItem('kallim:lang')||'ar';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';var t=localStorage.getItem('kallim:theme')||'system';var d=t==='dark'||(t==='system'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');document.documentElement.style.colorScheme=d?'dark':'light';}catch(e){}",
           }}
         />
       </head>

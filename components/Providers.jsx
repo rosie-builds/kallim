@@ -2,6 +2,7 @@
 import { useEffect } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { LanguageProvider } from '@/lib/i18n';
+import { ThemeProvider } from '@/lib/theme';
 import Header from './Header';
 import Footer from './Footer';
 import SignupDialog from './SignupDialog';
@@ -20,16 +21,18 @@ export default function Providers({ children }) {
   }, []);
 
   return (
-    <LanguageProvider>
-      <MotionConfig reducedMotion="user">
-        <a className="skip" href="#main">
-          تخطَّ للمحتوى
-        </a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
-        <SignupDialog />
-      </MotionConfig>
-    </LanguageProvider>
+    <ThemeProvider>
+      <LanguageProvider>
+        <MotionConfig reducedMotion="user">
+          <a className="skip" href="#main">
+            تخطَّ للمحتوى
+          </a>
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+          <SignupDialog />
+        </MotionConfig>
+      </LanguageProvider>
+    </ThemeProvider>
   );
 }

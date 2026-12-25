@@ -9,6 +9,8 @@ import { TRAVEL } from '@/lib/travel';
 export const metadata = { title: 'المكتبة — كلّم' };
 
 const CARDS = [
+  { href: '/review/', ar: 'مراجعة المفردات', en: 'Vocabulary review', sub: 'طابور متباعد', body: 'البطاقة اللي تغلط فيها ترجع بعد ١٠ دقايق، واللي تعرفها المسافة بتزيد — الطابور بيتخزن على جهازك.' },
+  { href: '/exam/', ar: 'امتحان المستوى', en: 'Level exam', sub: '١٥ دقيقة · ٥ مستويات', body: 'امتحان مؤقت بيتبني من محتوى المستوى، بنتيجة لكل مهارة ومراجعة لكل غلطة.' },
   { href: '/grammar/', ar: 'القواعد', en: 'Grammar', sub: `${GRAMMAR.length} موضوع · ${TOTAL_GRAMMAR_EXERCISES} تمرين`, body: 'كل موضوع: الفكرة، القاعدة، جدول، أمثلة، الكلمات الدالة، أخطاء العرب، وتمارين بشرح عربي.' },
   { href: '/conversations/', ar: 'المحادثات', en: 'Conversations', sub: `${CONVERSATIONS.length} حوار · ${SITUATIONS.length} موقف`, body: 'ترجمة سطر بسطر، جمل مهمة، ووضع تمثيل أدوار عشان تتكلم إنت.' },
   { href: '/reading/', ar: 'القراءة', en: 'Reading', sub: `${READINGS.length} قطعة · ${TOTAL_READING_QUESTIONS} سؤال`, body: 'قطع متدرجة بمسرد كلمات وأسئلة فهم (فكرة، تفصيل، استنتاج، معنى) وشرح عربي.' },

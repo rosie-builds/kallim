@@ -138,6 +138,37 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section tools-band">
+        <div className="shell">
+          <span className="eyebrow">{pick({ ar: 'أدوات بتشتغل', en: 'Working tools' })}</span>
+          <h2 className="section-title">{pick({ ar: 'مش صفحات قراءة — أدوات بتستخدمها', en: 'Not just pages — tools you use' })}</h2>
+          <p className="section-sub">
+            {pick({
+              ar: 'النطق بالميكروفون، المراجعة المتباعدة، امتحان لكل مستوى، وشهادة باسمك — كلها بتشتغل على جهازك وبتتحفظ من غير حساب.',
+              en: 'Mic pronunciation scoring, spaced repetition, a timed exam per level and a certificate with your name — all working on your device, no account.',
+            })}
+          </p>
+          <div className="tool-strip">
+            {[
+              { href: '/pronunciation/', ar: 'تدريب النطق', en: 'Pronunciation', body: { ar: 'اتكلم في المايك، وسكور كلمة بكلمة.', en: 'Speak into the mic, word-by-word score.' }, icon: 'M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3zM5 11a7 7 0 0014 0M12 18v3' },
+              { href: '/review/', ar: 'مراجعة متباعدة', en: 'Spaced review', body: { ar: 'طابور مستحق النهاردة و«بعدين».', en: 'Due today and coming-back-later queue.' }, icon: 'M4 5h16M4 12h10M4 19h7' },
+              { href: '/exam/', ar: 'امتحان مستوى', en: 'Level exam', body: { ar: '١٥ دقيقة، نتيجة لكل مهارة.', en: '15 minutes, per-skill result.' }, icon: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3' },
+              { href: '/dashboard/', ar: 'لوحة تقدمي', en: 'Dashboard', body: { ar: 'ستريك، هدف يومي، وإتقان كل مهارة.', en: 'Streak, daily goal, skill mastery.' }, icon: 'M4 19V9M10 19V5M16 19v-7M22 19H2' },
+            ].map((tool) => (
+              <Reveal key={tool.href}>
+                <Link href={tool.href} className="tool-card">
+                  <span className="tool-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24"><path d={tool.icon} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                  </span>
+                  <strong>{pick({ ar: tool.ar, en: tool.en })}</strong>
+                  <span>{pick(tool.body)}</span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section sample">
         <div className="shell sample-grid">
           <Reveal className="sample-copy">

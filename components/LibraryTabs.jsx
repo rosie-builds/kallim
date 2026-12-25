@@ -8,6 +8,8 @@ const TABS = [
   { href: '/conversations/', ar: 'المحادثات', en: 'Conversations' },
   { href: '/reading/', ar: 'القراءة', en: 'Reading' },
   { href: '/vocabulary/', ar: 'المفردات', en: 'Vocabulary' },
+  { href: '/review/', ar: 'المراجعة', en: 'Review' },
+  { href: '/exam/', ar: 'الامتحان', en: 'Exam' },
   { href: '/pronunciation/', ar: 'النطق', en: 'Pronunciation' },
   { href: '/drill/', ar: 'تدريب اليوم', en: 'Daily drill' },
 ];
