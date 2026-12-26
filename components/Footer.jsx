@@ -36,8 +36,8 @@ export default function Footer() {
 
         <div className="footer-col">
           <h3>{t('footer.legal')}</h3>
-          <Link href="/about/">{t('footer.privacy')}</Link>
-          <Link href="/about/">{t('footer.terms')}</Link>
+          <Link href="/privacy/">{t('footer.privacy')}</Link>
+          <Link href="/terms/">{t('footer.terms')}</Link>
         </div>
       </div>
       <div className="shell footer-bottom">

@@ -95,6 +95,12 @@ export default function Dashboard() {
           <p className="tiny-note">
             {nextLevel ? `${pick({ ar: 'مستواك', en: 'Your level' })}: ${nextLevel.cefr} · ${pick(nextLevel.name)}` : pick({ ar: 'لسه محددتش مستواك', en: 'No level set yet' })}
           </p>
+          <p className="local-note">
+            {pick({
+              ar: 'تقدمك محفوظ في المتصفح ده بس — لو مسحت بيانات المتصفح أو فتحت من جهاز تاني هيبدأ من الأول.',
+              en: 'Your progress is saved in this browser only — clear your browser data or open the site on another device and it starts from the beginning.',
+            })}
+          </p>
         </div>
         <div className="streak-card">
           <span className="streak-flame" aria-hidden="true">

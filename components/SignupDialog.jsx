@@ -83,6 +83,12 @@ export default function SignupDialog() {
           <>
             <h2 id="signup-title">{t('signup.title')}</h2>
             <p className="muted">{t('signup.sub')}</p>
+            <p className="local-note">
+              {pick({
+                ar: 'تقدمك محفوظ في المتصفح ده بس — لو مسحت بيانات المتصفح أو فتحت من جهاز تاني هيبدأ من الأول.',
+                en: 'Your progress is saved in this browser only — clear your browser data or open the site on another device and it starts from the beginning.',
+              })}
+            </p>
             <form className="signup-form" onSubmit={submit} noValidate>
               <label>
                 <span>{t('signup.name')}</span>
